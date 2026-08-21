@@ -1,0 +1,212 @@
+.couple-section {
+  padding: 6rem 2rem;
+  background-color: var(--color-bg);
+}
+
+.couple-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.person-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+}
+
+.person-image-wrapper {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  margin-bottom: 2rem;
+}
+
+.person-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.groom-image-fix {
+  object-position: 70% 30%;
+}
+
+.circle-border {
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  width: calc(100% + 30px);
+  height: calc(100% + 30px);
+  border-radius: 50%;
+  border: 6px solid var(--color-gold);
+  border-right-color: transparent; /* Create the crescent effect */
+  transform: rotate(45deg);
+  z-index: 3;
+}
+
+.person-card:last-child .circle-border {
+  transform: rotate(-135deg); /* Flip for the bride */
+}
+
+.diagonal-line {
+  position: absolute;
+  top: 50%;
+  left: -40px;
+  width: calc(100% + 80px);
+  height: 1px;
+  background-color: rgba(255,255,255,0.5);
+  transform: translateY(-50%) rotate(-45deg);
+  z-index: 1;
+}
+
+.person-card:last-child .diagonal-line {
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.person-info {
+  margin-top: 1rem;
+}
+
+.cursive-text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+}
+
+.gold-text {
+  color: var(--color-gold);
+}
+
+.person-subtext {
+  font-family: var(--font-sans);
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.person-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  max-width: 250px;
+  line-height: 1.5;
+  color: #fff;
+}
+
+/* Center Invitation */
+.invitation-center {
+  flex: 1.5;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-bg-alt);
+  padding: 3rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.center-top-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  letter-spacing: 4px;
+  color: #fff;
+}
+
+.hearts-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+  width: 80%;
+}
+
+.hearts-divider .line {
+  flex: 1;
+  height: 1px;
+  background-color: rgba(212, 175, 55, 0.5);
+}
+
+.invitation-cursive {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.invitation-text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #aaa;
+  margin-bottom: 1.5rem;
+}
+
+.invitation-day {
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.invitation-date {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.invitation-location {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: #aaa;
+  margin-bottom: 2rem;
+}
+
+.rsvp-button-center {
+  background-color: var(--color-gold);
+  color: #000;
+  border: none;
+  padding: 0.8rem 3rem;
+  border-radius: 30px;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.rsvp-button-center:hover {
+  background-color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+}
+
+@media (max-width: 900px) {
+  .couple-container {
+    flex-direction: column;
+    gap: 4rem;
+  }
+  
+  .invitation-center {
+    order: 3; /* Move to bottom on mobile */
+    width: 100%;
+  }
+}

@@ -1,0 +1,468 @@
+.rsvp-section {
+  padding: 8rem 2rem;
+  background-color: var(--color-bg);
+  position: relative;
+}
+
+.rsvp-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.rsvp-box-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--color-bg-alt);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.rsvp-info-side {
+  padding: 3.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 1px solid rgba(212, 175, 55, 0.1);
+  background: linear-gradient(135deg, rgba(20,20,20,1) 0%, rgba(10,10,10,1) 100%);
+}
+
+.rsvp-title {
+  font-family: var(--font-serif);
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 2px;
+}
+
+.rsvp-intro-text p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+.highlight-text {
+  font-weight: 500;
+  font-style: italic;
+}
+
+.rsvp-venue-details {
+  margin-top: 1.2rem;
+  padding: 1.2rem;
+  background: rgba(212, 175, 55, 0.08);
+  border-radius: 10px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.venue-title {
+  color: #d4af37;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+}
+
+.venue-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #fff;
+  margin: 0.2rem 0;
+}
+
+.venue-address {
+  font-size: 0.9rem;
+  color: #bbb;
+  margin: 0.2rem 0;
+}
+
+.venue-date {
+  font-size: 0.9rem;
+  color: #d4af37;
+  margin-top: 0.4rem;
+  font-weight: 500;
+}
+
+/* Dress code callout in left box */
+.rsvp-dress-code-box {
+  margin-top: 1rem;
+  padding: 1.1rem 1.2rem;
+  background: rgba(255, 77, 77, 0.06);
+  border: 1px solid rgba(255, 77, 77, 0.3);
+  border-radius: 10px;
+}
+
+.dress-box-header {
+  margin-bottom: 0.3rem;
+}
+
+.dress-box-title {
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  color: #d4af37;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.dress-box-theme {
+  font-size: 1.05rem;
+  color: #ffffff;
+  margin: 0.2rem 0;
+}
+
+.dress-box-rule {
+  font-size: 0.82rem;
+  color: #ff9999;
+  line-height: 1.4;
+  margin-top: 0.3rem;
+}
+
+.dress-box-rule strong {
+  color: #ff5555;
+}
+
+/* Left side contact */
+.rsvp-side-contact {
+  margin-top: 1rem;
+  padding: 0.9rem 1.2rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
+
+.side-contact-label {
+  font-size: 0.7rem;
+  letter-spacing: 1.5px;
+  color: #a0a0a0;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.side-contact-text {
+  font-size: 0.9rem;
+  color: #ddd;
+  margin: 0;
+}
+
+.floral-divider-small {
+  width: 100px;
+  height: 2px;
+  background: var(--color-gold);
+  margin-top: 1.5rem;
+  opacity: 0.5;
+}
+
+.rsvp-form-side {
+  padding: 3.5rem;
+  background-color: var(--color-bg-alt);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+.form-group label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--color-gold);
+  letter-spacing: 2px;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem 0.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 6px;
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.form-group select {
+  background-color: #1a1a1f;
+  cursor: pointer;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-gold);
+  background: rgba(212, 175, 55, 0.06);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.15);
+}
+
+.form-row {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.form-group.half {
+  flex: 1;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 1.1rem;
+  margin-top: 0.8rem;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(212, 175, 55, 0.05) 100%);
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #d4af37 0%, #aa820a 100%);
+  color: #0d0d0f;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+}
+
+/* Bottom Inquiry notice */
+.form-bottom-inquiry {
+  margin-top: 1.4rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.form-inquiry-text {
+  font-size: 0.82rem;
+  color: #aaa;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.form-phone-link, .form-whatsapp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.form-phone-link:hover, .form-whatsapp-link:hover {
+  color: #f3e5ab;
+  text-decoration: underline;
+}
+
+.inquiry-sep {
+  margin: 0 0.5rem;
+  color: #555;
+}
+
+/* VIP Confirmation Pass */
+.vip-pass-card {
+  text-align: center;
+  padding: 2.5rem 2rem;
+  background: radial-gradient(circle at top, rgba(212, 175, 55, 0.12) 0%, rgba(15, 15, 18, 0.95) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.vip-badge-header {
+  margin-bottom: 1.2rem;
+}
+
+.vip-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #d4af37;
+  padding: 0.3rem 1rem;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 50px;
+  background: rgba(212, 175, 55, 0.08);
+}
+
+.vip-name {
+  font-size: 2.2rem;
+  margin-bottom: 0.4rem;
+  font-family: var(--font-serif);
+}
+
+.vip-side-tag {
+  display: inline-block;
+  margin-bottom: 0.8rem;
+}
+
+.vip-side-tag span {
+  font-size: 0.8rem;
+  color: #d4af37;
+  padding: 0.25rem 0.8rem;
+  background: rgba(212, 175, 55, 0.1);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.vip-status-message {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 1.8rem;
+}
+
+.vip-guest-count {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: #d4af37;
+  font-size: 0.95rem;
+}
+
+.vip-sub-names {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.vip-dress-reminder {
+  display: block;
+  margin-top: 0.8rem;
+  padding: 0.5rem;
+  background: rgba(212, 175, 55, 0.08);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #f3e5ab;
+}
+
+.calendar-actions {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.calendar-prompt {
+  font-size: 0.85rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #aaa;
+  margin-bottom: 1rem;
+}
+
+.calendar-btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.cal-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--font-sans);
+}
+
+.cal-whatsapp {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: #ffffff;
+  border: none;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.25);
+}
+
+.cal-whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+  color: #ffffff;
+}
+
+.cal-sub-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8rem;
+}
+
+.cal-google {
+  background: linear-gradient(135deg, #d4af37 0%, #aa820a 100%);
+  color: #0d0d0f;
+  border: none;
+}
+
+.cal-google:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.35);
+}
+
+.cal-apple {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  color: #fff;
+}
+
+.cal-apple:hover {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+.vip-contact-reminder {
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.vip-footer-links {
+  margin-top: 1.5rem;
+}
+
+.reset-rsvp-btn {
+  background: transparent;
+  border: none;
+  color: #777;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.reset-rsvp-btn:hover {
+  color: #bbb;
+}
+
+@media (max-width: 992px) {
+  .rsvp-box-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .rsvp-info-side {
+    padding: 2.5rem 1.8rem;
+    border-right: none;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+  }
+  .rsvp-form-side {
+    padding: 2.5rem 1.8rem;
+  }
+  .rsvp-title {
+    font-size: 2.2rem;
+  }
+}

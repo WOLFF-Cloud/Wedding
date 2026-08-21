@@ -1,0 +1,208 @@
+.dress-code-section {
+  padding: 5rem 2rem 3rem;
+  background-color: var(--color-bg);
+  position: relative;
+}
+
+.dress-code-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.dress-code-card {
+  background: linear-gradient(180deg, rgba(20, 20, 26, 0.95) 0%, rgba(12, 12, 16, 0.98) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 16px;
+  padding: 3.5rem 3rem;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+.dress-code-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #d4af37;
+  padding: 0.35rem 1.2rem;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 50px;
+  background: rgba(212, 175, 55, 0.08);
+  margin-bottom: 1.2rem;
+}
+
+.dress-code-title {
+  font-family: var(--font-serif);
+  font-size: 2.6rem;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+}
+
+.dress-code-subtitle {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #bbbbbb;
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+}
+
+/* Red / Gold Warning Banner: NO WHITE */
+.no-white-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  background: linear-gradient(135deg, rgba(255, 77, 77, 0.12) 0%, rgba(212, 175, 55, 0.08) 100%);
+  border: 1.5px solid rgba(255, 77, 77, 0.4);
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+  text-align: left;
+  margin-bottom: 3rem;
+  box-shadow: 0 8px 25px rgba(255, 77, 77, 0.1);
+}
+
+.no-white-icon {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.no-white-heading {
+  font-size: 1rem;
+  letter-spacing: 1.5px;
+  color: #ff6b6b;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+}
+
+.no-white-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #e0e0e0;
+  margin: 0;
+}
+
+.no-white-text strong {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Attire Grid */
+.attire-guides-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+  text-align: left;
+}
+
+.attire-guide-box {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 12px;
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.attire-icon-title {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+}
+
+.attire-icon-title h3 {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #d4af37;
+  margin: 0;
+}
+
+.attire-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #cccccc;
+  margin-bottom: 1.2rem;
+  flex-grow: 1;
+}
+
+.attire-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.attire-tags span {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.6rem;
+  background: rgba(212, 175, 55, 0.08);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 4px;
+  color: #e5c977;
+}
+
+/* Palette */
+.palette-wrapper {
+  padding-top: 1.8rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.palette-label {
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #a0a0a0;
+  font-weight: 600;
+}
+
+.palette-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.swatch-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.swatch-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.swatch-item span {
+  font-size: 0.75rem;
+  color: #bbb;
+}
+
+@media (max-width: 768px) {
+  .dress-code-card {
+    padding: 2.5rem 1.5rem;
+  }
+  .dress-code-title {
+    font-size: 2rem;
+  }
+  .attire-guides-grid {
+    grid-template-columns: 1fr;
+  }
+  .no-white-banner {
+    flex-direction: column;
+    padding: 1.2rem;
+  }
+}

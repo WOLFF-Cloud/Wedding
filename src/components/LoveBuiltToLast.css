@@ -1,0 +1,88 @@
+.built-to-last-section {
+  position: relative;
+  padding: 10rem 2rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.built-to-last-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  z-index: 1;
+}
+
+.built-to-last-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(5,5,5,0.85);
+  z-index: 2;
+}
+
+.built-to-last-container {
+  position: relative;
+  z-index: 10;
+  max-width: 800px;
+  text-align: center;
+}
+
+.built-to-last-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.divider {
+  width: 50px;
+  height: 3px;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+}
+
+.section-subtitle {
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 1.2rem;
+}
+
+.built-to-last-content .section-title {
+  margin-bottom: 0;
+  color: #fff;
+}
+
+.built-to-last-content .story-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.built-to-last-content .story-conclusion {
+  margin-top: 3rem;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .built-to-last-content .story-text {
+    font-size: 1.1rem;
+  }
+  .built-to-last-content .story-conclusion span {
+    font-size: 1.5rem !important;
+  }
+}
